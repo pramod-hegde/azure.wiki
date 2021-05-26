@@ -1,6 +1,8 @@
 Vaccine slots finder logic app will scan all the available cowin vaccine slots and send an email with the details
 
+Code: [vaccine-slot-finder.json](https://github.com/pramod-hegde/azure/blob/main/logic%20apps/cowin%20vaccine%20slot%20finder/vaccine-slot-finder.json)
 
+**Designer View**
 ![](https://github.com/pramod-hegde/azure/blob/main/logic%20apps/cowin%20vaccine%20slot%20finder/vaccine-slot-scanner.png)
 
 
