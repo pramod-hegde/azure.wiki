@@ -1,2 +1,10 @@
+Vaccine slots finder logic app will scan all the available cowin vaccine slots and send an email with the details
+
 
 ![](https://github.com/pramod-hegde/azure/blob/main/logic%20apps/cowin%20vaccine%20slot%20finder/vaccine-slot-scanner.png)
+
+
+Co-WIN Public APIs Reference: [https://apisetu.gov.in/public/marketplace/api/cowin](https://apisetu.gov.in/public/marketplace/api/cowin)
+
+Appointment availability endpoint used in the app: ​`/v2​/appointment​/sessions​/public​/calendarByDistrict`
+
